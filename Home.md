@@ -1,0 +1,1 @@
+Welcome to the wiki page that records my progress in the coding exercises for the summer school! :)
